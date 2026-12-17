@@ -1,0 +1,12 @@
+{
+  "name": "commonvoice-status",
+  "version": "0.2.1",
+  "module": "commonvoice_status",
+  "python_path": "src",
+  "entry": "commonvoice_status.main:main",
+  "icon": "se.danielnylander.CommonVoiceStatus",
+  "description": "View Mozilla Common Voice recording statistics per language",
+  "deb_depends": "gir1.2-adw-1, gir1.2-gtk-4.0, python3 (>= 3.10), python3-gi",
+  "rpm_depends": "gtk4, libadwaita, python3 >= 3.10, python3-gobject",
+  "license": "GPL-3.0-or-later"
+}

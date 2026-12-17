@@ -43,9 +43,9 @@ class CommonVoiceStatusApp(Adw.Application):
     def __init__(self):
         super().__init__(
             application_id="se.danielnylander.CommonVoiceStatus",
-        GLib.set_application_name(_("Common Voice Status"))
             flags=Gio.ApplicationFlags.DEFAULT_FLAGS,
         )
+        GLib.set_application_name(_("Common Voice Status"))
         if HAS_NOTIFY:
             _Notify.init("commonvoice-status")
         about_action = Gio.SimpleAction.new("about", None)
